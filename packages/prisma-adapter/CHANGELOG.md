@@ -1,5 +1,12 @@
 # @better-auth/prisma-adapter
 
+## 1.6.21
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @better-auth/core@1.6.21
+
 ## 1.6.20
 
 ### Patch Changes
